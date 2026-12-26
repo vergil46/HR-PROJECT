@@ -1,0 +1,37 @@
+
+
+1. KPI Values
+
+- Total Employees: 22K
+- Total Departments: 13
+- Total Job Titles: 185
+- HQ Employees: 75.25%
+- Remote Employees: 24.75%
+- Average Employee Age: 38.43 years
+
+2. Key HR Findings
+
+- The organization has approximately 22,000 employees.
+- Employees are distributed across 13 departments.
+- The organization has 185 different job titles.
+- 75.25% of employees belong to the HQ category.
+- 24.75% of employees belong to the remote category.
+- The average employee age is 38.43 years.
+- Engineering has the highest employee concentration among departments.
+- Ohio has the largest employee concentration by state.
+- Cleveland has the highest employee concentration by city.
+
+3. Business Recommendations
+
+- Review employee distribution across departments to identify staffing gaps.
+- Improve workforce planning based on department-wise employee counts.
+- Monitor remote and HQ work arrangements.
+- Analyze employee age distribution for future workforce planning.
+- Standardize job titles to reduce overlapping roles.
+- Focus on employee retention and workforce satisfaction.
+- Monitor hiring trends to support future recruitment planning.
+4. Conclusion
+
+- HR Analytics helps the organization understand its workforce.
+- KPI analysis supports better HR decision-making.
+- Dashboard insights help improve recruitment, employee management and workforce planning.
